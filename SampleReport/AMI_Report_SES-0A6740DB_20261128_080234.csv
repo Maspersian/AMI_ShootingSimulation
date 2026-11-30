@@ -1,0 +1,51 @@
+﻿AMI Shooting Simulation - Session Report
+
+SESSION DETAILS
+Field,Value
+Report generated,2026-11-28 08:02:49
+Application,AMI_ShootingSimulation 1.0.0
+Shooter ID,SHOOTER-001
+Shooter name,Placeholder Shooter
+Session ID,SES-0A6740DB
+Scenario,Standard Precision Shoot
+Scenario description,One shooter fires at one circular target. Maximum 10 shots within 60 seconds.
+Target (zones and points),"Circular target, radius 1.00 m; zones: Bullseye <= 0.20 m = 10 pts; Inner <= 0.40 m = 8 pts; Middle <= 0.60 m = 6 pts; Outer <= 0.80 m = 4 pts; Edge <= 1.00 m = 2 pts; outside = 0 pts"
+Distance to target (m),13.5
+Session date (local time),2026-11-28 08:02:34
+Session duration (s),10.3
+Time limit (s),60
+Maximum shots,10
+Completion status,EndedEarly
+End reason,UserEnded
+Total score,48
+Shot count,8
+Hits,7
+Misses,1
+Score check,OK (the shot points add up to the total score)
+Database save status,Saved - Saved to MySQL (8 shots)
+
+SHOTS
+"Impact position is measured from the target center in meters (X positive = right, Y positive = up). Mouse position is in screen pixels. Time is seconds since the session started."
+Shot order,Shot ID,Time (s),Since previous (s),Mouse X (px),Mouse Y (px),Impact X (m),Impact Y (m),Distance from center (m),Zone,Result,Points
+1,SES-0A6740DB-S01,1.22,1.22,956,552,-0.055,0.092,0.107,Bullseye,HIT,10
+2,SES-0A6740DB-S02,2.25,1.03,964,533,0.055,-0.172,0.181,Bullseye,HIT,10
+3,SES-0A6740DB-S03,3.90,1.64,943,543,-0.236,-0.033,0.238,Inner,HIT,8
+4,SES-0A6740DB-S04,4.77,0.87,927,551,-0.457,0.078,0.464,Middle,HIT,6
+5,SES-0A6740DB-S05,5.61,0.85,907,544,-0.734,-0.019,0.735,Outer,HIT,4
+6,SES-0A6740DB-S06,6.40,0.78,897,549,-0.873,0.050,0.874,Edge,HIT,2
+7,SES-0A6740DB-S07,6.82,0.42,852,539,-1.497,-0.089,1.500,Miss,MISS,0
+8,SES-0A6740DB-S08,8.66,1.84,982,555,0.305,0.134,0.333,Inner,HIT,8
+
+ANALYSIS
+Measure,Value
+Hit rate (%),88
+Average score per shot,6.00
+Best shot (points),10
+Worst shot (points),0
+First shot at (s),1.2
+Last shot at (s),8.7
+Average interval between shots (s),1.1
+Average distance from center (m),0.55
+Group center X (m),-0.436
+Group center Y (m),0.005
+Group spread (m),0.469

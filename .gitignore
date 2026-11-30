@@ -1,0 +1,22 @@
+# Secrets: never commit these
+Assets/StreamingAssets/db_config.json
+Assets/StreamingAssets/db_config.json.meta
+
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# Builds (zip your final build separately)
+/[Bb]uild/
+/[Bb]uilds/
+
+# Visual Studio and IDE files (Unity regenerates them)
+.vs/
+*.csproj
+*.sln
+*.suo
+*.user
